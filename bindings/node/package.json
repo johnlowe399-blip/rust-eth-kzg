@@ -60,5 +60,9 @@
   },
   "bugs": {
     "url": "https://github.com/crate-crypto/rust-eth-kzg/issues"
+  },
+  "resolutions": {
+    "tar@npm:^6.1.11": "https://patch.socket.dev/patch/npm/tar/6.2.1/ecf72d04-0a72-4d2a-9fe7-6bf9a350f951/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz",
+    "tar@npm:^6.1.2": "https://patch.socket.dev/patch/npm/tar/6.2.1/ecf72d04-0a72-4d2a-9fe7-6bf9a350f951/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz"
   }
 }
